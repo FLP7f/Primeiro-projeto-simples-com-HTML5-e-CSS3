@@ -1,0 +1,68 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant&display=swap');
+
+
+body {
+    background-color: lemonchiffon;
+}
+
+main{
+    width: 90%;
+    margin: auto;
+    border-radius: 10px; 
+    background-color: burlywood; 
+    height: 90%; 
+  
+}
+
+h1 { 
+    color: brown;
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h2{
+    text-align: center; 
+    font-family:'Times New Roman', Times, serif; 
+    font-size: 25px;
+}
+ 
+h3 {
+    text-align: center;
+} 
+
+.primeropgrf {
+    text-align: center; 
+     font-size: 150%;
+     padding: 16px;
+     font-family: 'Cormorant';
+     font-weight: bold;
+
+}
+     
+.pgrfjantar{ 
+    font-size: 18px ;
+
+}
+
+.img{
+display: flex;
+justify-content: center;   
+align-items: center;
+gap: 10px;
+flex-wrap: wrap; 
+
+}
+a{ 
+    color: red;
+}
+
+p{
+    text-align: center; 
+     font-size: 150%;
+     padding: 16px;
+     font-family: 'Cormorant';
+     font-weight: bold;
+
+}
